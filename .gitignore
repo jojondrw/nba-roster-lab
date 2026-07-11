@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vscode/
+/data/
+.venv/
+.ipynb_checkpoints/
+stitch nba/
