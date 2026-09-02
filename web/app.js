@@ -236,8 +236,9 @@ function recPlayers(players) {
   return players
     .map((p) => {
       const src = p.nba_id ? NBA_PHOTO(p.nba_id) : FALLBACK;
+      const sub = p.team ? `${p.team} &middot; ${p.ws} WS` : `${p.ws} WS`;
       return `<div class="rec"><img src="${src}" alt="" onerror="this.src='${FALLBACK}'" />
-        <div class="rec-name">${p.player}</div><div class="rec-sub">${p.team} &middot; ${p.ws} WS</div></div>`;
+        <div class="rec-name">${p.player}</div><div class="rec-sub">${sub}</div></div>`;
     })
     .join("");
 }
